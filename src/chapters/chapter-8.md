@@ -10,7 +10,9 @@ category: 'Chapters 7-9'
 
 ## Chapter Summary
 
-text here....
+Teamwork is especially important in customer support, as resolving incidents often requires people with different areas of expertise to work together. A service desk may handle the initial customer interaction, but more complex issues can involve other support groups, specialists, or external vendors. Consequently, the support organization's effectiveness depends in part on how well information and responsibilities are shared among people. Chapter Eight discusses how teams develop, the roles people take on within a team, and the characteristics that contribute to successful teamwork, as well as the importance of understanding and respecting individual differences, since team members may approach problems differently or have different strengths and working styles.
+
+Being an effective team player involves more than completing assigned tasks; members need to communicate openly, cooperate with one another, and take responsibility for their contributions to the team’s overall performance. Team leaders set direction, manage conflict, and help the team achieve its objectives. Differences of opinion within a team are not necessarily harmful, but they must be handled constructively so disagreements do not interfere with the team’s work. Finally, virtual teams and the DevOps movement introduce a new dimension of teamwork, where collaboration can extend across departments, locations, and organizational boundaries.
 
 ## Key Terms
 
