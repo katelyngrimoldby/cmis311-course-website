@@ -16,7 +16,20 @@ Organizations can create and maintain knowledge resources to resolve incidents a
 
 ## Key Terms
 
-- *Term*: Definition
+- *Case-Based Reasoning:* A searching technique that uses everyday language to ask users questions and interpret answers; built on a bank of past cases.
+- *Content Management System:* Software used to manage website content.
+- *Data Analytics:* The science of examining raw data to find meaningful patterns, unknown correlations, and useful information.
+- *Extranet:* A website accessible by the general public, but that requires a password to access some or all parts of the site.
+- *Fuzzy Logic:* A searching technique where all results with a partial match to the search criteria are presented, even when conflicting information exists, or no exact match is present.
+- *Hyperlink:* Text or graphics in a document that allow readers to jump to a related area.
+- *Hypermedia:* A storage method in which information is stored in a graphical form, and users can access it nonlinearly using hyperlinks.
+- *Hypertext:* A storage method in which information is stored in a non-graphical form, and users can access it nonlinearly using hyperlinks.
+- *Integrated ITSM Solution:* A suite of systems that helps companies manage incidents, problems, knowledge, changes, service assets, configuration management, and request fulfillment processes.
+- *Intranet:* A secure, privately maintained website for employees, accessible only to authorized personnel.
+- *Query By Example:* A searching technique that uses queries to find records that match and can include search operators.
+- *Search Operator:* A connecting word that dictates a logical relationship, such as AND, OR, and NOT.
+- *Technical Writing:* A type of writing documentation that explains technical issues or activities in language that nontechnical people can understand.
+
 
 ## External Resources
 

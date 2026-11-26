@@ -16,7 +16,11 @@ Additionally, analysts can use strategies to manage challenging interactions and
 
 ## Key Terms
 
-- *Term*: Definition
+- *Follow-Through:* The act of keeping promises to the customer, including making callbacks, whether or not the incident has a resolution.
+- *Follow-Up:* The act of having a service desk or company representative contact the customer after resolution to verify the customer is satisfied, and the incident has not recurred.
+- *Positive Imagery:* Using mental pictures or images to influence thinking positively.
+- *Positive Self-Talk:* Using words to influence thinking positively.
+
 
 ## External Resources
 
