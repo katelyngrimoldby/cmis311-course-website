@@ -1,6 +1,9 @@
 ---
 title: 'Chapter 9: Minimizing Stress and Avoiding Burnout'
 category: 'Chapters 7-9'
+cover: '../assets/cover-images/chapter-8.webp'
+coverAlt: 'A person sitting at a desk in front of a laptop, with one hand resting near the bridge of the nose and eyes'
+coverAttr: 'Luis Alvarez/Getty Images'
 ---
 ## On This Page
 
@@ -11,6 +14,8 @@ category: 'Chapters 7-9'
 ## Chapter Summary
 
 Customer support can be a stressful occupation because service desk professionals must manage incoming requests, resolve incidents, assist coworkers, and keep up with changing technology. Stress is a normal response to life's demands, but its effects depend on how much stress a person experiences and how they respond. Some stress can be beneficial because it motivates people and helps them stay focused on their goals; this is called eustress. However, excessive stress can become distress, resulting in anxiety, strain, and reduced motivation. Stress can come from different sources, including institutional stressors related to the organization, situational stressors related to the work itself, and personal stressors arising from individual circumstances. Understanding these sources makes it easier to identify which factors can be changed and which require different coping strategies.
+
+![Ergonomically aligned chair, monitor, and keyboard](../assets/figures/9-5.png)
 
 Managing stress also requires developing habits that help maintain control over work and personal responsibilities, such as staying organized, managing time effectively, taking breaks, exercising, and maintaining an ergonomic workspace to reduce physical strain. Additionally, long-term stress can cause burnout, a form of physical and emotional exhaustion that requires deliberate recovery. It can develop when stress goes unmanaged over time, especially when people feel overwhelmed or unable to control their workload. Organizational habits, such as keeping incident records current, regularly checking open requests, and planning daily tasks, can reduce the pressure of an overwhelming or unpredictable work environment. 
 
