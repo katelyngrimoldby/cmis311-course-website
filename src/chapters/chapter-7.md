@@ -30,4 +30,17 @@ Service desk analysts also benefit from professional skills such as project mana
 
 ## External Resources
 
-- [link](#)
+- [Indeed - A Guide on Business Fundamentals (Strategies and Skills)](https://ca.indeed.com/career-advice/career-development/business-fundamentals)
+- [Harvard Business School - 7 Business Fundamentals Professionals in Every Industry Should Know](https://online.hbs.edu/blog/post/business-fundamentals)
+- [Indeed - 8 Impotant Business Communication Skills (With Examples)](https://ca.indeed.com/career-advice/resumes-cover-letters/business-communication-skills)
+- [Vantage Partners - How to Effectively Present Technical Ideas to Business Audiences](https://www.vantagepartners.com/insights/presenting-technical-ideas-to-business-audiences)
+- [Microsoft - Getting Started: Introduction to Project Management](https://support.microsoft.com/en-us/project/getting-started-introduction-to-project-management)
+- [Project Management Institute - What is Project Management?](https://www.pmi.org/about/what-is-project-management)
+- [Asana - Project Management Resources](https://asana.com/resources/project-management)
+- [Microsoft Project](https://www.microsoft.com/en-us/microsoft-365/project/microsoft-project-enterprise-plans-and-pricing)
+- [Atlassian - Trello Guide](https://trello.com/guide)
+- [CBS University of Applied Sciences - Presenting Successfully: 16 Tips to Improve Your Presentation Skills and Give a Killer Presentation](https://www.cbs.de/en/blog/15-effective-presentation-tips-to-improve-presentation-skills)
+- [Queen's University Student Academic Success Services](https://sass.queensu.ca/resources/online/presentations)
+- [Tableau - What it Data Visualization? Definition, Examples, and Learning Resources](https://sass.queensu.ca/resources/online/presentations)
+- [Investopedia - What is Return on Investment (ROI) and How to Calculate it](https://www.investopedia.com/terms/r/returnoninvestment.asp)
+- [Investopedia - Cost-Benefit Analysis Explained: Usage, Advantages, and Drawbacks](https://www.investopedia.com/terms/c/cost-benefitanalysis.asp)

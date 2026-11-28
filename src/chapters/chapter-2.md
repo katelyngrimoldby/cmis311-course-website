@@ -26,4 +26,13 @@ Even with a complete understanding of the problem and an accurate, effective res
 
 ## External Resources
 
-- [link](#)
+- [Univeristy of Waterloo - Effective Communication: Barrier and Strategies](https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/effective-communication-barriers-and-strategies)
+- [FEMA - Effective Communication Student Manual](https://training.fema.gov/emiweb/is/is242b/student%20manual/sm_complete.pdf)
+- [Indeed - Passive vs. Active Listening: What's the Difference?](https://www.indeed.com/career-advice/career-development/passive-vs-active-listening)
+- [SkallsYouNeed - Non-Verbal Communication](https://www.skillsyouneed.com/ips/nonverbal-communication.html)
+- [The Social Skills Center - Verbal vs. Nonverbal Communication](https://socialskillscenter.com/the-difference-between-verbal-and-nonverbal-communication/)
+- [Open University - The 7 Cs of Communication](https://www.open.edu/openlearn/money-business/hybrid-working-change-management/content-section-4.2)
+- [Southern New Hampshire University - Types of Communication Styles and How to Identify Them](https://www.snhu.edu/about-us/newsroom/liberal-arts/types-of-communication-styles)
+- [Psychology Today - Emotional Intelligence](https://www.psychologytoday.com/ca/basics/emotional-intelligence)
+- [Stanford Online - 10 Tips for Communicating Technical Ideas to Non-Technical People](https://online.stanford.edu/10-tips-communicating-technical-ideas-non-technical-people)
+- [Commanding Presence - How to Explain Technical Information to Non-Technical Audiences](https://commandingpresence.com/how-to-explain-technical-information-to-non-technical-audiences/)

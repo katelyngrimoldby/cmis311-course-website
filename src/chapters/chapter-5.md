@@ -24,4 +24,12 @@ Additionally, analysts can use strategies to manage challenging interactions and
 
 ## External Resources
 
-- [link](#)
+- [Canadian Centre for Occupational Health and Safety - Violence and Harrasment in the Workplace - Dealing with Negative Interactions](https://www.ccohs.ca/oshanswers/psychosocial/violence/violence_negative.html)
+- [Retail Council of Canada - De-escalation Tips for Front Line Workers](https://www.retailcouncil.org/wp-content/uploads/2018/08/De-escalation-tips-for-retailers.pdf)
+- [Zemenday - How Great Call Center Agents De-escalate Angry Customers](https://zemenaytech.com/blog/de-escalating-angry-customers)
+- [Program on Negotation Harvard Law School - How to Deal with Difficult Customers](https://www.pon.harvard.edu/daily/dealing-with-difficult-people-daily/deal-with-difficult-customers/)
+- [Program on Negotation Harvard Law School - How to Handle Difficult Customers](https://www.pon.harvard.edu/daily/dealing-with-difficult-people-daily/handle-difficult-customers/)
+- [Psychology Today - Emotional Intelligence](https://www.psychologytoday.com/ca/basics/emotional-intelligence)
+- [Bland - 16 Actionable Tips for Handling Difficult Calls like a Pro](https://www.bland.ai/blog/handling-difficult-calls)
+- [Myra Golden - Master Customer Call Control: Redirect with Empathy and Solutions](https://youtu.be/1JaBN7S4MPs)
+- [Canadian Centre for Occupational Health and Safety](https://www.ccohs.ca/products/courses/difficult)

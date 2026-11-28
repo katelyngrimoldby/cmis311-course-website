@@ -33,4 +33,13 @@ Organizations can create and maintain knowledge resources to resolve incidents a
 
 ## External Resources
 
-- [link](#)
+- [Google - Technical Writing Resources](https://developers.google.com/tech-writing/resources)
+- [Microsoft - Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/)
+- [Canada.ca - Content Style Guide](https://design.canada.ca/style-guide/)
+- [Accessibility Standards Canada - Guidelines for Creating Accessible Documents](https://accessible.canada.ca/guidelines-creating-accessible-documents)
+- [Consortium for Service Innovation - Knowledge-Centered Success (KCS)](https://www.serviceinnovation.org/kcs/)
+- [Consortium for Service Innovation - KCS v6 Practices Guide](https://www.serviceinnovation.org/included/docs/KCS_v6_Practices_Guide_2023_06_08.pdf)
+- [Microsoft Support](https://support.microsoft.com/)
+- [Apple Support](https://support.apple.com/)
+- [Google Help](https://support.google.com/)
+- [Purdue OWL - Email Etiquette](https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html)

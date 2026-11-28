@@ -25,4 +25,15 @@ Managing stress also requires developing habits that help maintain control over 
 
 ## External Resources
 
-- [link](#)
+- [Canadian Centre for Occupational Health and Safety - Mental Health: Dealing with Stress in the Workplace](https://www.ccohs.ca/oshanswers/psychosocial/mh/stress_workplace.html)
+- [Canadian Psychological Association - "Psychology Works" Fact Sheet: Workplace Burnout](https://cpa.ca/psychology-works-fact-sheet-workplace-burnout)
+- [Government of Canada - Mental Health in the Workplace](https://www.canada.ca/en/employment-social-development/services/health-safety/mental-health.html)
+- [CDC - Providing Support for Worker Mental Health](https://www.cdc.gov/mental-health/caring/providing-support-for-workers-and-professionals.html)
+- [Priority Management - Time and Workload Management](https://www.prioritymanagement.com/time-and-workload-management)
+- [PMC Training - Overwhelmed? Strategies to Manage Your Time and Workload](https://pmctraining.com/articles-and-resources/overwhelmed-strategies-to-manage-your-time-and-workload/)
+- [Canadian Centre for Occupational Health and Safety - Working in a Sitting Position - Basic Requirements](https://www.ccohs.ca/oshanswers/ergonomics/sitting/sitting_basic.html)
+- [Canadian Centre for Occupational Health and Safety - Ergonomics](https://www.ccohs.ca/oshanswers/ergonomics)
+- [CDC - About Sleep](https://www.cdc.gov/sleep/about/index.html)
+- [CDC - About Physical Activity](https://www.cdc.gov/physical-activity/php/about/index.html)
+- [Government of Canada - Employee Assistance Program](https://www.canada.ca/en/health-canada/services/environmental-workplace-health/occupational-health-safety/employee-assistance-services/employee-assistance-program.html)
+- [Canadian Centre for Occupational Health and Safety - Healthy Workplaces](https://www.ccohs.ca/healthyworkplaces)

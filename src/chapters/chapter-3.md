@@ -31,4 +31,13 @@ Additionally, effective call handling involves not only answering customers’ q
 
 ## External Resources
 
-- [link](#)
+- [Zendesk - 18 Call Center Tips for Delivering Exceptional Customer Service](https://www.zendesk.com/blog/ccaas/call-center/10-best-call-center-etiquette-tips-support-agents/)
+- [Salesforce - Call Centre Best Practices: 6 Things a Rep Should Never Say](https://www.salesforce.com/ca/service/contact-center/call-center/best-practices/)
+- [Indeed - 15 Phone Skills to Use When Communicating with Customers](https://www.indeed.com/career-advice/career-development/phone-skills)
+- [Canadian Centre for Occupational Health and Safety - Dealing with Difficult or Hostile Customers](https://www.ccohs.ca/products/courses/difficult)
+- [Genesys - Contact Centre Definitions](https://www.genesys.com/definitions)
+- [IBM - What is Contact Center as a Service (CCaaS)?](https://www.ibm.com/think/topics/contact-center-as-a-service)
+- [Five9 - Genius CX](https://www.five9.com/platform)
+- [NiCE - CXone](https://www.nice.com/products/cxone)
+- [Talkdesk - Cloud Contact Center](https://www.talkdesk.com/cloud-contact-center/)
+- [Genesys - Genesys Cloud](https://www.genesys.com/genesys-cloud)

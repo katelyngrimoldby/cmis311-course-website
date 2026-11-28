@@ -34,4 +34,17 @@ Although incident management resolves an individual incident, it doesn’t preve
 
 ## External Resources
 
-- [link](#)
+- [Atlassian - The Incident Management Process: An ITIL Worflow, Step by Step](https://www.atlassian.com/incident-management/itsm)
+- [Atlassian Incident Handbook](https://www.atlassian.com/incident-management/handbook)
+- [Atlassian - The Incident Management Workflow for Service Projects](https://support.atlassian.com/jira-service-management-cloud/docs/the-incident-management-workflow-for-service-projects/)
+- [IBM - What is Incident Management?](https://www.ibm.com/think/topics/incident-management)
+- [Atlassian - What is Problem Management?](https://www.atlassian.com/itsm/problem-management)
+- [American Society for Quality - What is Root Cause Analysis?](https://asq.org/quality-resources/root-cause-analysis)
+- [Business Analyst Learnings - Cause and Effect Analysis](https://www.businessanalystlearnings.com/ba-techniques/2018/5/19/cause-effect-analysis)
+- [Microsoft - What is Remote Desktop Software?](https://www.microsoft.com/en-ca/windows-365/remote-desktop-software)
+- [AnyDesk - The Fast Remote Desktop Application](https://anydesk.com/en)
+- [LogMeIn - Rescue](https://www.logmein.com/products/rescue)
+- [ServiceNow - IT Service Management](https://www.servicenow.com/products/itsm.html)
+- [Atlassian - Jira Service Management](https://www.atlassian.com/software/jira/service-management)
+- [ManageEngine - ServiceDesk Plus](https://www.manageengine.com/products/service-desk/)
+- [Microsoft - Windows Client Troubleshooting](https://learn.microsoft.com/en-us/troubleshoot/windows-client/welcome-windows-client)

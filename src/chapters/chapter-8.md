@@ -23,4 +23,14 @@ Being an effective team player involves more than completing assigned tasks; mem
 
 ## External Resources
 
-- [link](#)
+- [Belbin - Belbin and Tuckman](https://www.belbin.com/resources/articles-directory/belbin-and-tuckman)
+- [Atlassian - Team Playbook](https://www.atlassian.com/team-playbook)
+- [Belbin - Team Roles](https://www.belbin.com/about/belbin-team-roles)
+- [International Personality Item Pool](https://ipip.ori.org/)
+- [Open-Source Phychometrics Project - Big Five Personality Test](https://openpsychometrics.org/tests/IPIP-BFFM)
+- [16Personalities - Free Personality Test](https://www.16personalities.com/free-personality-test)
+- [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software)
+- [Slack - Team Collaboration](https://slack.com/intl/en-gb/features)
+- [Zoom - Collaboration Tools](https://www.zoom.com/en/products/collaboration-tools)
+- [Atlassian - What is DevOps?](https://www.atlassian.com/devops)
+- [Google Cloud](https://cloud.google.com/devops)

@@ -35,4 +35,14 @@ Customer satisfaction depends on understanding customer expectations and deliver
 
 ## External Resources
 
-- [link](#)
+- [Zendesk - What is Customer Service? Key Skills & Examples](https://www.zendesk.com/blog/customer-service/support/what-is-customer-service)
+- [Microsoft - Contact Center Platform](https://www.microsoft.com/en-us/dynamics-365/products/contact-center)
+- [Harvard Business School - Customer Experience Management (CXM) Strategies that Drive Brand Loyalty](https://online.hbs.edu/blog/post/customer-experience-management)
+- [ITIL - Certifications](https://www.itil.com/certifications)
+- [Atlassian - What is an SLA? Service Level Agreement Explained](https://www.atlassian.com/itsm/service-request-management/slas)
+- [Atlassian - What is IT Service Management (ITSM)?](https://www.atlassian.com/itsm)
+- [Salesforce - Top 5 Customer Service Trends to Watch in 2026](https://www.salesforce.com/ca/service/customer-service-trends)
+- [Qualtrics - The top Customer Service Metrics to Measure](https://www.qualtrics.com/articles/customer-experience/service-metrics)
+- [Qualtrics - What is Customer Effort Score (CES) & How do I Measure it?](https://www.qualtrics.com/articles/customer-experience/customer-effort-score)
+- [Server Academy - IT Support Career Path: From Help Desk to Senior Roles](https://www.serveracademy.com/blog/it-support-career-path)
+- [HDI - IT Support and Service Management Training & Certification](https://www.thinkhdi.com/education)
