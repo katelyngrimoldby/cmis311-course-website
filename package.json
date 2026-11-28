@@ -13,5 +13,11 @@
   },
   "dependencies": {
     "astro": "^7.4.13"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^1.7.0",
+    "typescript-eslint": "^8.74.0"
   }
 }
