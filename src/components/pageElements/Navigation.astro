@@ -1,0 +1,15 @@
+---
+import { groupedChapters } from "@util";
+import Submenu from "@components/ui/Submenu.astro";
+---
+
+<nav class='nav'>
+  <ul>
+    <li>
+      <a href='/'>Home</a>
+    </li>
+    {Object.entries(groupedChapters).map(([category, chapters]) => (
+      <Submenu menuLabel={category} chapters={chapters} />
+    ))}
+  </ul>
+</nav>

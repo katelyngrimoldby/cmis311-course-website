@@ -1,0 +1,10 @@
+---
+interface Props {
+  selector: string;
+  label: string;
+}
+
+const { selector, label } = Astro.props;
+---
+
+<button data-js={selector}>{label}</button>

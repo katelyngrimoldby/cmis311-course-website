@@ -1,0 +1,18 @@
+---
+import { trimTitle } from "@util";
+import ButtonLink from "@components/ui/ButtonLink.astro";
+
+interface Props {
+  title: string;
+  previous?: string;
+  next?: string;
+}
+
+const { title, previous, next } = Astro.props;
+---
+
+<div>
+  {previous && <ButtonLink href={`/chapters/${previous}`} label='Previous' />}
+  <span>{trimTitle(title)}</span>
+  {next && <ButtonLink href={`/chapters/${next}`} label='Next' />}
+</div>

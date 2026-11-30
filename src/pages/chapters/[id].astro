@@ -1,0 +1,32 @@
+---
+import { getCollection, render } from "astro:content";
+import { Image } from "astro:assets";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import ChapterSwitcher from "@components/pageElements/ChapterSwitcher.astro";
+
+export async function getStaticPaths() {
+  const chapters = await getCollection("chapters");
+
+  return chapters.map((chapter) => ({
+    params: { id: chapter.id },
+    props: { chapter },
+  }));
+}
+
+const { chapter } = Astro.props;
+const { Content } = await render(chapter);
+---
+
+<BaseLayout title={chapter.data.title}>
+  <h1>{chapter.data.title}</h1>
+  <figure>
+    <Image src={chapter.data.cover} alt={chapter.data.coverAlt} />
+    <figcaption>{chapter.data.coverAttr}</figcaption>
+  </figure>
+  <Content />
+  <ChapterSwitcher
+    title={chapter.data.title}
+    previous={chapter.data.previous}
+    next={chapter.data.next}
+  />
+</BaseLayout>

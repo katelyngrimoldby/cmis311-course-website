@@ -1,0 +1,21 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  menuLabel: string;
+  chapters: CollectionEntry<"chapters">[];
+}
+
+const { menuLabel, chapters } = Astro.props;
+---
+
+<li>
+  {menuLabel}
+  <ul>
+    {chapters.map((chapter) => (
+      <li>
+        <a href={`/chapters/${chapter.id}`}>{chapter.data.title}</a>
+      </li>
+    ))}
+  </ul>
+</li>
