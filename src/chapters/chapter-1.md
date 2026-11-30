@@ -4,6 +4,7 @@ category: 'Chapters 1-3'
 cover: '../assets/cover-images/chapter-1.webp'
 coverAlt: 'Customer satisfaction percentage guage on a smartphone.'
 coverAttr: 'Dilok Klaisataporn/Shutterstock'
+next: 'chapter-2'
 ---
 ## On This Page
 
@@ -21,20 +22,20 @@ Customer satisfaction depends on understanding customer expectations and deliver
 
 ## Key Terms
 
-- *Automatic Call Distributor:* A telephone technology that answers, queues, and routes calls to the next available analyst.
-- *Configuration Management System:* A set of tools and databases for the management of IT asset information, including linking that information to incidents, problems, known errors, changes, and releases.
-- *Customer Service Value Chain:* A connected set of activities that adds value when serving customers.
-- *Email Response Management System:* A system that enables service desks to manage high-volume chat, email, and web form communications.
-- *Information Technology Infrastructure Library:* A collection of best practices for IT service management.
-- *ISO/IEC 20000:* An international standard for IT service management that provides formal, auditable requirements for establishing, implementing, and continually improving a service management system.
-- *IT Service Management:* A discipline for managing IT services, focusing on the quality of those services and the relationship that the IT organization has with its customers.
-- *Knowledge Base Administrator:* An individual who develops and oversees the knowledge management process, ensuring the data within the knowledge management system is accurate, complete, and current.
-- *Knowledge-Centered Support:* A methodology that treats capturing and maintaining knowledge resources as a natural part of support, rather than an additional task.
-- *Knowledge Management System:* A set of tools and databases used to store, manage, and present knowledge resources like documents, resolutions, policies and procedures, and known errors.
-- *Multi-Level Support Model:* A structure commonly used in service desks, where the desk refers incidents it cannot resolve to the appropriate internal group, external vendor, or subject matter expert.
-- *Operational Level Agreement:* An agreement between internal support groups that reinforces a Service Level Agreement by ensuring all parties understand their respective responsibilities.
-- *Service Level Agreement:* A written document that outlines the services the service desk can provide the customer and how service performance is measured, as well as the customer’s responsibilities.
-- *Web 2.0:* A term referring to the emergence of websites that emphasize user-generated content and interactivity.
+- **Automatic Call Distributor:** A telephone technology that answers, queues, and routes calls to the next available analyst.
+- **Configuration Management System:** A set of tools and databases for the management of IT asset information, including linking that information to incidents, problems, known errors, changes, and releases.
+- **Customer Service Value Chain:** A connected set of activities that adds value when serving customers.
+- **Email Response Management System:** A system that enables service desks to manage high-volume chat, email, and web form communications.
+- **Information Technology Infrastructure Library:** A collection of best practices for IT service management.
+- **ISO/IEC 20000:** An international standard for IT service management that provides formal, auditable requirements for establishing, implementing, and continually improving a service management system.
+- **IT Service Management:** A discipline for managing IT services, focusing on the quality of those services and the relationship that the IT organization has with its customers.
+- **Knowledge Base Administrator:** An individual who develops and oversees the knowledge management process, ensuring the data within the knowledge management system is accurate, complete, and current.
+- **Knowledge-Centered Support:** A methodology that treats capturing and maintaining knowledge resources as a natural part of support, rather than an additional task.
+- **Knowledge Management System:** A set of tools and databases used to store, manage, and present knowledge resources like documents, resolutions, policies and procedures, and known errors.
+- **Multi-Level Support Model:** A structure commonly used in service desks, where the desk refers incidents it cannot resolve to the appropriate internal group, external vendor, or subject matter expert.
+- **Operational Level Agreement:** An agreement between internal support groups that reinforces a Service Level Agreement by ensuring all parties understand their respective responsibilities.
+- **Service Level Agreement:** A written document that outlines the services the service desk can provide the customer and how service performance is measured, as well as the customer’s responsibilities.
+- **Web 2.0:** A term referring to the emergence of websites that emphasize user-generated content and interactivity.
 
 
 ## External Resources

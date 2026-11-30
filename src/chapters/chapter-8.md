@@ -4,6 +4,8 @@ category: 'Chapters 7-9'
 cover: '../assets/cover-images/chapter-8.webp'
 coverAlt: 'A group of diverse office employees celebrating teamwork with a high five.'
 coverAttr: 'Yan Krukau/Pexels'
+previous: 'chapter-7'
+next: 'chapter-9'
 ---
 ## On This Page
 
@@ -21,10 +23,10 @@ Being an effective team player involves more than completing assigned tasks; mem
 
 ## Key Terms
 
-- *Application of Training Investments:* A comparison of an analyst’s resolution and reopen rates before and after attending training.
-- *DevOps:* A cultural and professional movement that emphasizes communication, collaboration, and integration between software developers and IT operations professionals.
-- *Early Life Support:* A stage in the service lifecycle that occurs between service deployment and full acceptance into operation.
-- *Service Desk Mission:* A written statement describing the customers served by the service desk, the services provided, and how they’re delivered.
+- **Application of Training Investments:** A comparison of an analyst’s resolution and reopen rates before and after attending training.
+- **DevOps:** A cultural and professional movement that emphasizes communication, collaboration, and integration between software developers and IT operations professionals.
+- **Early Life Support:** A stage in the service lifecycle that occurs between service deployment and full acceptance into operation.
+- **Service Desk Mission:** A written statement describing the customers served by the service desk, the services provided, and how they’re delivered.
 
 ## External Resources
 

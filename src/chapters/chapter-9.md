@@ -4,6 +4,7 @@ category: 'Chapters 7-9'
 cover: '../assets/cover-images/chapter-8.webp'
 coverAlt: 'A person sitting at a desk in front of a laptop, with one hand resting near the bridge of the nose and eyes'
 coverAttr: 'Luis Alvarez/Getty Images'
+previous: 'chapter-8'
 ---
 ## On This Page
 
@@ -21,11 +22,11 @@ Managing stress also requires developing habits that help maintain control over 
 
 ## Key Terms
 
-- *Beginning-of-Day Checklist:* A list of tasks an analyst performs at the start of every workday.
-- *Carpal Tunnel Syndrome:* A common repetitive stress injury affecting hands and wrists linked to repetitive hand movements like typing.
-- *Distress:* A negative form of stress that can cause strain, anxiety, or suffering.
-- *Eustress:* A positive form of stress that motivates and creates a sense of accomplishment.
-- *Repetitive Stress Injuries:* Damage to muscles, tendons, nerves, or joints caused by repeating the same motion, holding an awkward posture, or overusing a body part over time.
+- **Beginning-of-Day Checklist:** A list of tasks an analyst performs at the start of every workday.
+- **Carpal Tunnel Syndrome:** A common repetitive stress injury affecting hands and wrists linked to repetitive hand movements like typing.
+- **Distress:** A negative form of stress that can cause strain, anxiety, or suffering.
+- **Eustress:** A positive form of stress that motivates and creates a sense of accomplishment.
+- **Repetitive Stress Injuries:** Damage to muscles, tendons, nerves, or joints caused by repeating the same motion, holding an awkward posture, or overusing a body part over time.
 
 
 ## External Resources

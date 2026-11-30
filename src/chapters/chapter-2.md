@@ -4,6 +4,8 @@ category: 'Chapters 1-3'
 cover: '../assets/cover-images/chapter-2.webp'
 coverAlt: 'Two men having a conversation in an office.'
 coverAttr: 'Vitaly Gariev/Pexels'
+previous: 'chapter-1'
+next: 'chapter-3'
 ---
 ## On This Page
 
@@ -21,13 +23,13 @@ Even with a complete understanding of the problem and an accurate, effective res
 
 ## Key Terms
 
-- *Active Listening:* A communication practice that involves active participation and making the speaker feel heard and understood.
-- *Closed-Ended Question:* A type of question that needs only a short response, such as an affirmative or negative response.
-- *Jargon:* Specialized or technical language specific to a trade or profession that is not commonly known.
-- *Nonverbal Communication:* Any form of communication that does not involve words, such as facial expressions and body language.
-- *Open-Ended Questions:* A type of question that requires a longer response beyond a simple affirmative or negative response.
-- *Paraphrase:* To restate information using slightly different words.
-- *Social Listening:* The process of finding and evaluating what people are saying about a company, individual, product, or brand online.
+- **Active Listening:** A communication practice that involves active participation and making the speaker feel heard and understood.
+- **Closed-Ended Question:** A type of question that needs only a short response, such as an affirmative or negative response.
+- **Jargon:** Specialized or technical language specific to a trade or profession that is not commonly known.
+- **Nonverbal Communication:** Any form of communication that does not involve words, such as facial expressions and body language.
+- **Open-Ended Questions:** A type of question that requires a longer response beyond a simple affirmative or negative response.
+- **Paraphrase:** To restate information using slightly different words.
+- **Social Listening:** The process of finding and evaluating what people are saying about a company, individual, product, or brand online.
 
 ## External Resources
 

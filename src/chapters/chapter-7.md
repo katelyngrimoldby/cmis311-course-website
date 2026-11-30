@@ -4,6 +4,8 @@ category: 'Chapters 7-9'
 cover: '../assets/cover-images/chapter-7.webp'
 coverAlt: 'Three people in a conference room attenting a presentation.'
 coverAttr: 'People Images/Vecteezy'
+previous: 'chapter-6'
+next: 'chapter-8'
 ---
 ## On This Page
 
@@ -21,16 +23,16 @@ Service desk analysts also benefit from professional skills such as project mana
 
 ## Key Terms
 
-- *Business Analyst:* A person who is skilled at working with end users to determine their needs.
-- *Business and IT Alignment:* A process that ensures information technologies support corporate goals and objectives.
-- *Business Case:* A report that describes the business rationale for a considered change and its associated costs, benefits, and risks.
-- *Business Productivity Team:* A team whose singular focus is on improving user productivity and business outcomes.
-- *Change Control Plan:* A description of the project scope’s management and how agreed-upon changes are to be incorporated into project deliverables.
-- *Cost-Benefit Analysis:* A business calculation that compares the costs and benefits of several potential solutions to determine the optimal option.
-- *Gantt Chart:* A type of bar chart often used to illustrate a project schedule.
-- *Project Charter:* A short document formally authorizing the project and granting authority to the project manager.
-- *Scope Creep:* Unplanned changes to a project’s scope.
-- *Work Breakdown Structure:* A task-oriented breakdown of the work to be done.
+- **Business Analyst:** A person who is skilled at working with end users to determine their needs.
+- **Business and IT Alignment:** A process that ensures information technologies support corporate goals and objectives.
+- **Business Case:** A report that describes the business rationale for a considered change and its associated costs, benefits, and risks.
+- **Business Productivity Team:** A team whose singular focus is on improving user productivity and business outcomes.
+- **Change Control Plan:** A description of the project scope’s management and how agreed-upon changes are to be incorporated into project deliverables.
+- **Cost-Benefit Analysis:** A business calculation that compares the costs and benefits of several potential solutions to determine the optimal option.
+- **Gantt Chart:** A type of bar chart often used to illustrate a project schedule.
+- **Project Charter:** A short document formally authorizing the project and granting authority to the project manager.
+- **Scope Creep:** Unplanned changes to a project’s scope.
+- **Work Breakdown Structure:** A task-oriented breakdown of the work to be done.
 
 
 ## External Resources

@@ -4,6 +4,8 @@ category: 'Chapters 1-3'
 cover: '../assets/cover-images/chapter-3.webp'
 coverAlt: 'Woman smiling while holding a corded desk phone by her ear.'
 coverAttr: 'Ground Picture/Shutterstock'
+previous: 'chapter-2'
+next: 'chapter-4'
 ---
 ## On This Page
 
@@ -21,17 +23,17 @@ Additionally, effective call handling involves not only answering customers’ q
 
 ## Key Terms
 
-- *Announcement System:* A phone technology that greets callers when no analysts are available and can provide information while customers are on hold.
-- *Automated Attendant:* An ACD feature that routes calls based on caller input.
-- *Automatic Number Identification:* A service that discloses the caller's telephone number.
-- *Cold Transfer:* A manner of transferring a call where the analyst stays on the line only until they can confirm the call has been transferred successfully.
-- *Computer Telephony Integration:* The connection of computing technology with telephone technology to exchange information and increase productivity.
-- *Hot Transfer:* A manner of transferring a call where the analyst, customer, and transfer recipient remain in a conference call.
-- *Screen Pop:* A CTI function that enables caller information to appear on an analyst’s monitor based on information captured by the telephone system.
-- *Skills-Based Routing:* An ACD feature that matches the skills of available analysts to the requirements of a call, so the ACD can route the call to appropriately qualified analysts.
-- *Voice over Internet Protocol:* A technology protocol that translates voice communication to data for transmission over an internet or network connection.
-- *Voice Response Unit:* A telephone technology that integrates with a database or network management system to obtain information or perform a function.
-- *Warm Transfer:* A manner of transferring a call where the analyst introduces the customer to the transfer recipient before leaving the call.
+- **Announcement System:** A phone technology that greets callers when no analysts are available and can provide information while customers are on hold.
+- **Automated Attendant:** An ACD feature that routes calls based on caller input.
+- **Automatic Number Identification:** A service that discloses the caller's telephone number.
+- **Cold Transfer:** A manner of transferring a call where the analyst stays on the line only until they can confirm the call has been transferred successfully.
+- **Computer Telephony Integration:** The connection of computing technology with telephone technology to exchange information and increase productivity.
+- **Hot Transfer:** A manner of transferring a call where the analyst, customer, and transfer recipient remain in a conference call.
+- **Screen Pop:** A CTI function that enables caller information to appear on an analyst’s monitor based on information captured by the telephone system.
+- **Skills-Based Routing:** An ACD feature that matches the skills of available analysts to the requirements of a call, so the ACD can route the call to appropriately qualified analysts.
+- **Voice over Internet Protocol:** A technology protocol that translates voice communication to data for transmission over an internet or network connection.
+- **Voice Response Unit:** A telephone technology that integrates with a database or network management system to obtain information or perform a function.
+- **Warm Transfer:** A manner of transferring a call where the analyst introduces the customer to the transfer recipient before leaving the call.
 
 
 ## External Resources
