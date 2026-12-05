@@ -2,6 +2,7 @@
 import { getCollection, render } from "astro:content";
 import { Image } from "astro:assets";
 import BaseLayout from "@layouts/BaseLayout.astro";
+import ChapterNav from "@components/pageElements/ChapterNav.astro";
 import ChapterSwitcher from "@components/pageElements/ChapterSwitcher.astro";
 
 export async function getStaticPaths() {
@@ -14,19 +15,116 @@ export async function getStaticPaths() {
 }
 
 const { chapter } = Astro.props;
-const { Content } = await render(chapter);
+const { Content, headings } = await render(chapter);
 ---
 
 <BaseLayout title={chapter.data.title}>
-  <h1>{chapter.data.title}</h1>
-  <figure>
-    <Image src={chapter.data.cover} alt={chapter.data.coverAlt} />
-    <figcaption>{chapter.data.coverAttr}</figcaption>
-  </figure>
-  <Content />
+  <section class="hero">
+    <h1>{chapter.data.title}</h1>
+    <figure>
+      <Image src={chapter.data.cover} alt={chapter.data.coverAlt} />
+      <figcaption>{chapter.data.coverAttr}</figcaption>
+    </figure>
+  </section>
+  <div class="content">
+    <ChapterNav headings={headings} />
+    <article>
+      <Content />
+    </article>
+  </div>
   <ChapterSwitcher
     title={chapter.data.title}
     previous={chapter.data.previous}
     next={chapter.data.next}
   />
 </BaseLayout>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: space-between;
+    gap: 4rem;
+    align-items: center;
+    background-color: var(--green);
+    padding: 2rem;
+    border-radius: 1rem;
+  }
+  h1 {
+    color: var(--white);
+    margin-bottom: 2rem;
+  }
+
+  figure {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+
+    img {
+      width: 100%;
+      border-radius: 0.5rem;
+    }
+
+    figcaption {
+      text-align: right;
+      color: var(--white);
+      font-size: 0.8rem;
+      font-style: italic;
+    }
+  }
+
+  .content {
+    display: flex;
+    gap: 4rem;
+  }
+
+  article {
+    flex: 1;
+    margin-bottom: 4rem;
+
+    & :global(h2) {
+      margin-top: 4rem;
+      color: var(--dark-green);
+    }
+
+    & :global(a) {
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      color: var(--mid-dark-green);
+
+      &:hover {
+        color: var(--dark-green);
+      }
+    }
+
+    & :global(img) {
+      margin: 2rem auto;
+    }
+
+    & :global(h2[id="key-terms"] + ul linot(:first-of-type)) {
+      margin-top: 0.5rem;
+    }
+
+    & :global(h2[id="external-resources"] + ul) {
+      list-style: none;
+      padding: 0;
+    }
+  }
+
+  @media (width < 1024px) {
+    .hero {
+      display: block;
+    }
+    .content {
+      flex-direction: column;
+      gap: 0;
+    }
+  }
+
+  @media (width < 768px) {
+    h1 {
+      font-size: 1.75rem;
+      line-height: 2.25rem;
+    }
+  }
+</style>

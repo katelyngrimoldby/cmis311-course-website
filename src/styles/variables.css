@@ -1,0 +1,11 @@
+:root {
+  --green: #738718;
+  --mid-dark-green: #566416;
+  --dark-green: #384014;
+  --light-green: #c8db70;
+  --white: #fffffc;
+  --off-white: #f6f7f0;
+  --black: #070805;
+
+  --min-card-width: 330px;
+}

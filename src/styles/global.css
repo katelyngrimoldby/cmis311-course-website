@@ -1,60 +1,54 @@
-/* 1. Use a more-intuitive box-sizing model */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+@import "./variables.css";
+@import "./reset.css";
 
-/* 2. Remove default margin */
 * {
-  margin: 0;
+  interpolate-size: allow-keywords;
 }
 
-/* 3. Add accessible line-height and improve text rendering */
-body {
-  line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
+img {
+  height: auto;
 }
 
-/* 4. Improve media defaults */
-img,
-picture,
-video,
-canvas,
-svg {
-  display: block;
-  max-width: 100%;
+html {
+  scroll-behavior: smooth;
 }
 
-/* 5. Inherit fonts for form controls */
-input,
-button,
-textarea,
-select {
-  font: inherit;
+h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 3.5rem;
 }
 
-/* 6. Avoid text overflows */
+h2 {
+  font-size: 2rem;
+  line-height: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
 p,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  overflow-wrap: break-word;
+a,
+span,
+li {
+  font-size: 1.125rem;
+  letter-spacing: 0.5px;
 }
 
-/* 7. Improve line wrapping */
-p {
-  text-wrap: pretty;
+p,
+li {
+  line-height: 1.6rem;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  text-wrap: balance;
+a {
+  text-decoration: none;
+}
+
+@media (prefer-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    interpolate-size: numeric-only;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
 }

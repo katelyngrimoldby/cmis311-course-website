@@ -12,7 +12,43 @@ const { title, previous, next } = Astro.props;
 ---
 
 <div>
-  {previous && <ButtonLink href={`/chapters/${previous}`} label='Previous' />}
-  <span>{trimTitle(title)}</span>
-  {next && <ButtonLink href={`/chapters/${next}`} label='Next' />}
+  {previous ? (
+    <span>
+      <ButtonLink href={`/chapters/${previous}`} label="Previous" />
+    </span>
+  ) : (
+    <span />
+  )}
+  <span class="title">{trimTitle(title)}</span>
+  {next ? (
+    <span>
+      <ButtonLink href={`/chapters/${next}`} label="Next" />
+    </span>
+  ) : (
+    <span />
+  )}
 </div>
+
+<style>
+  div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    width: max-content;
+    margin: 0 auto;
+
+    .title {
+      font-weight: 500;
+    }
+
+    & > * {
+      flex: 1;
+      min-width: 0;
+      font-size: 1.25rem;
+
+      a {
+        font-size: 1.25rem;
+      }
+    }
+  }
+</style>

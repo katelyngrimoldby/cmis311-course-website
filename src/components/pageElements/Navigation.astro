@@ -1,15 +1,67 @@
 ---
 import { groupedChapters } from "@util";
 import Submenu from "@components/ui/Submenu.astro";
+import MenuButton from "@components/ui/MenuButton.astro";
 ---
 
-<nav class='nav'>
-  <ul>
+<nav class="nav">
+  <MenuButton controls="menu" />
+  <ul data-js="menu" data-open="false">
     <li>
-      <a href='/'>Home</a>
+      <a href="/">Home</a>
     </li>
     {Object.entries(groupedChapters).map(([category, chapters]) => (
       <Submenu menuLabel={category} chapters={chapters} />
     ))}
   </ul>
 </nav>
+
+<style>
+  ul {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    justify-content: flex-start;
+    transition: max-height 300ms ease-in-out;
+
+    a {
+      color: var(--dark-green);
+      font-weight: 500;
+
+      &:hover {
+        color: var(--mid-dark-green);
+      }
+    }
+  }
+
+  @media (width < 1024px) {
+    ul {
+      display: block;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      z-index: 100;
+      width: 100%;
+      background-color: var(--off-white);
+      overflow: hidden;
+
+      li {
+        border-bottom: 1px solid var(--light-green);
+      }
+
+      a {
+        display: block;
+        width: 100%;
+        padding: 0.25rem 1rem;
+      }
+
+      &[data-open="false"] {
+        max-height: 0;
+      }
+      &[data-open="true"] {
+        max-height: 999px;
+      }
+    }
+  }
+</style>

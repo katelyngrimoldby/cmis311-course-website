@@ -1,0 +1,139 @@
+---
+interface Props {
+  controls: string;
+}
+
+const { controls } = Astro.props;
+---
+
+<button
+  class="menu-btn"
+  data-js="menuBtn"
+  data-controls={controls}
+  aria-label="Toggle navigation"
+  data-open="false"
+>
+  <span class="bars">
+    <span class="bar bar-top"></span>
+    <span class="bar bar-mid"></span>
+    <span class="bar bar-bot"></span>
+  </span>
+</button>
+
+<style>
+  .menu-btn {
+    --tap-size: 3rem;
+    --bar-width: 1.5rem;
+    --bar-height: 2px;
+    --bar-gap: 4px;
+    --duration: 300ms;
+    --curve: cubic-bezier(0.4, 0, 0.2, 1);
+
+    display: inline-grid;
+    place-items: center;
+    width: var(--tap-size);
+    height: var(--tap-size);
+    padding: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .bars {
+    position: relative;
+    width: var(--bar-width);
+    height: calc(var(--bar-height) * 3 + var(--bar-gap) * 2);
+  }
+
+  .bar {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: var(--bar-height);
+    border-radius: var(--bar-height);
+    background: var(--dark-green);
+  }
+
+  .bar-top {
+    top: 0;
+  }
+  .bar-mid {
+    top: 50%;
+    translate: 0 -50%;
+  }
+  .bar-bot {
+    bottom: 0;
+  }
+
+  .bar-top,
+  .bar-bot {
+    transition:
+      top var(--duration) var(--curve) var(--duration),
+      bottom var(--duration) var(--curve),
+      rotate var(--duration) var(--curve);
+  }
+  .bar-mid {
+    transition: opacity 0s linear var(--duration);
+  }
+
+  .menu-btn[data-open="true"] {
+    .bar-top,
+    .bar-bot {
+      transition:
+        top var(--duration) var(--curve),
+        bottom var(--duration) var(--curve),
+        rotate var(--duration) var(--curve) var(--duration);
+    }
+
+    .bar-top {
+      top: calc(50% - var(--bar-height) / 2);
+      rotate: 45deg;
+    }
+
+    .bar-bot {
+      bottom: calc(50% - var(--bar-height) / 2);
+      rotate: -45deg;
+    }
+
+    .bar-mid {
+      opacity: 0;
+      transition: opacity 0s linear var(--duration);
+    }
+  }
+
+  @media (width >= 1024px) {
+    .menu-btn {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('[data-js="menuBtn"');
+  const backdrop = document.querySelector('[data-js="backdrop"]');
+  const menuSelector = btn ? btn.getAttribute("data-controls") : null;
+  const menu = menuSelector
+    ? document.querySelector(`[data-js="${menuSelector}"]`)
+    : null;
+
+  const toggleOpen = (open: boolean) => {
+    btn?.setAttribute("data-open", String(open));
+    menu?.setAttribute("data-open", String(open));
+  };
+
+  btn?.addEventListener("click", () => {
+    toggleOpen(btn.getAttribute("data-open") !== "true");
+  });
+
+  backdrop?.addEventListener("click", () => {
+    toggleOpen(btn?.getAttribute("data-open") !== "true");
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && btn?.getAttribute("aria-expanded") === "true") {
+      toggleOpen(false);
+      btn.focus();
+    }
+  });
+</script>

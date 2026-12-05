@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import ChevronDown from "@assets/chevron-down.svg";
 
 interface Props {
   menuLabel: string;
@@ -9,9 +10,12 @@ interface Props {
 const { menuLabel, chapters } = Astro.props;
 ---
 
-<li>
-  {menuLabel}
-  <ul>
+<li class="submenu">
+  <button data-js="submenuBtn" data-controls={menuLabel} data-open="false">
+    {menuLabel}
+    <ChevronDown height="24px" width="24px" class="chevron" />
+  </button>
+  <ul data-js={menuLabel} data-open="false">
     {chapters.map((chapter) => (
       <li>
         <a href={`/chapters/${chapter.id}`}>{chapter.data.title}</a>
@@ -19,3 +23,122 @@ const { menuLabel, chapters } = Astro.props;
     ))}
   </ul>
 </li>
+
+<style>
+  .submenu {
+    position: relative;
+  }
+
+  button {
+    padding: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    gap: 0.5rem;
+    font-weight: 500;
+    color: var(--dark-green);
+  }
+
+  button,
+  a {
+    font-weight: 500;
+    color: var(--dark-green);
+
+    &:hover {
+      color: var(--mid-dark-green);
+    }
+  }
+
+  .chevron {
+    fill: var(--dark-green);
+    transition: rotate 300ms ease-in-out;
+  }
+
+  button:hover .chevron {
+    fill: var(--mid-dark-green);
+    rotate: 180deg;
+  }
+
+  ul {
+    list-style: none;
+    background-color: var(--light-green);
+    padding: 0;
+    overflow: hidden;
+    transition: max-height 300ms ease-in-out;
+    max-height: 0;
+
+    &[data-open="true"] {
+      max-height: 999px;
+    }
+
+    li a {
+      display: block;
+      padding: 0.25rem 0.5rem;
+      width: 100%;
+      border-top: 1px solid var(--green);
+
+      &:hover {
+        color: var(--black);
+      }
+    }
+
+    li:first-of-type a {
+      border-top: none;
+    }
+  }
+
+  button[data-open="true"] .chevron {
+    rotate: 180deg;
+  }
+
+  @media (width < 1024px) {
+    button,
+    a {
+      width: 100%;
+      padding: 0.25rem 1rem !important;
+    }
+  }
+
+  @media (width >= 1024px) {
+    button:hover + ul {
+      max-height: 999px;
+    }
+
+    ul {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      z-index: 10;
+      width: max-content;
+      border-radius: 0.25rem;
+
+      &:hover {
+        max-height: 999px;
+      }
+    }
+  }
+</style>
+
+<script>
+  const btns = document.querySelectorAll('[data-js="submenuBtn"]');
+
+  const toggleOpen = (btn: Element, menu: Element, open: boolean) => {
+    btn?.setAttribute("data-open", String(open));
+    menu?.setAttribute("data-open", String(open));
+  };
+
+  btns.forEach((btn) => {
+    const menuSelector = btn ? btn.getAttribute("data-controls") : null;
+    const menu = menuSelector
+      ? document.querySelector(`[data-js="${menuSelector}"]`)
+      : null;
+
+    if (menu) {
+      btn.addEventListener("click", () => {
+        toggleOpen(btn, menu, btn.getAttribute("data-open") !== "true");
+      });
+    }
+  });
+</script>

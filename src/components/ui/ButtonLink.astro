@@ -8,3 +8,21 @@ const { href, label } = Astro.props;
 ---
 
 <a href={href}>{label}</a>
+
+<style>
+  a {
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 0.25rem 0.5rem;
+    background-color: var(--green);
+    color: var(--white);
+    border-radius: 0.5rem;
+  }
+
+  a:hover {
+    background-color: var(--mid-dark-green);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  }
+</style>
