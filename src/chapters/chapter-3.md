@@ -1,17 +1,12 @@
 ---
-title: 'Chapter 3: Winning Telephone Skills'
-category: 'Chapters 1-3'
-cover: '../assets/cover-images/chapter-3.webp'
-coverAlt: 'Woman smiling while holding a corded desk phone by her ear.'
-coverAttr: 'Ground Picture/Shutterstock'
-previous: 'chapter-2'
-next: 'chapter-4'
+title: "Chapter 3: Winning Telephone Skills"
+category: "Chapters 1-3"
+cover: "../assets/cover-images/chapter-3.webp"
+coverAlt: "Woman smiling while holding a corded desk phone by her ear."
+coverAttr: "Ground Picture/Shutterstock"
+previous: "chapter-2"
+next: "chapter-4"
 ---
-## On This Page
-
-- [Chapter Summary](#chapter-summary)
-- [Key Terms](#key-terms)
-- [External Resources](#external-resources)
 
 ## Chapter Summary
 
@@ -34,7 +29,6 @@ Additionally, effective call handling involves not only answering customers’ q
 - **Voice over Internet Protocol:** A technology protocol that translates voice communication to data for transmission over an internet or network connection.
 - **Voice Response Unit:** A telephone technology that integrates with a database or network management system to obtain information or perform a function.
 - **Warm Transfer:** A manner of transferring a call where the analyst introduces the customer to the transfer recipient before leaving the call.
-
 
 ## External Resources
 

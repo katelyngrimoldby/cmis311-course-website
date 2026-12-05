@@ -1,17 +1,12 @@
 ---
-title: 'Chapter 4: Technical Writing Skills for Support Professionals'
-category: 'Chapters 4-6'
-cover: '../assets/cover-images/chapter-4.webp'
-coverAlt: 'Woman wiritng on notebook at desk with open laptop.'
-coverAttr: 'Julio Lopez/Unsplash'
-previous: 'chapter-3'
-next: 'chapter-5'
+title: "Chapter 4: Technical Writing Skills for Support Professionals"
+category: "Chapters 4-6"
+cover: "../assets/cover-images/chapter-4.webp"
+coverAlt: "Woman wiritng on notebook at desk with open laptop."
+coverAttr: "Julio Lopez/Unsplash"
+previous: "chapter-3"
+next: "chapter-5"
 ---
-## On This Page
-
-- [Chapter Summary](#chapter-summary)
-- [Key Terms](#key-terms)
-- [External Resources](#external-resources)
 
 ## Chapter Summary
 
@@ -36,7 +31,6 @@ Organizations can create and maintain knowledge resources to resolve incidents a
 - **Query By Example:** A searching technique that uses queries to find records that match and can include search operators.
 - **Search Operator:** A connecting word that dictates a logical relationship, such as AND, OR, and NOT.
 - **Technical Writing:** A type of writing documentation that explains technical issues or activities in language that nontechnical people can understand.
-
 
 ## External Resources
 

@@ -1,21 +1,16 @@
 ---
-title: 'Chapter 2: Developing Strong Listening and Communication Skills'
-category: 'Chapters 1-3'
-cover: '../assets/cover-images/chapter-2.webp'
-coverAlt: 'Two men having a conversation in an office.'
-coverAttr: 'Vitaly Gariev/Pexels'
-previous: 'chapter-1'
-next: 'chapter-3'
+title: "Chapter 2: Developing Strong Listening and Communication Skills"
+category: "Chapters 1-3"
+cover: "../assets/cover-images/chapter-2.webp"
+coverAlt: "Two men having a conversation in an office."
+coverAttr: "Vitaly Gariev/Pexels"
+previous: "chapter-1"
+next: "chapter-3"
 ---
-## On This Page
-
-- [Chapter Summary](#chapter-summary)
-- [Key Terms](#key-terms)
-- [External Resources](#external-resources)
 
 ## Chapter Summary
 
-Effective communication is essential to providing technical support and is a two-way street. Service desk professionals need to understand customer concerns before determining how to address them, so active listening is a key skill. It involves more than simply hearing what someone says; it requires paying attention to the speaker, showing that their concerns are taken seriously, and gathering enough information to understand their situation. In practice, active listening means paying attention to verbal and nonverbal cues, asking relevant questions, and avoiding interruptions or assumptions. An analyst who practices active listening can better identify the actual problem rather than responding to an incomplete or misunderstood description. 
+Effective communication is essential to providing technical support and is a two-way street. Service desk professionals need to understand customer concerns before determining how to address them, so active listening is a key skill. It involves more than simply hearing what someone says; it requires paying attention to the speaker, showing that their concerns are taken seriously, and gathering enough information to understand their situation. In practice, active listening means paying attention to verbal and nonverbal cues, asking relevant questions, and avoiding interruptions or assumptions. An analyst who practices active listening can better identify the actual problem rather than responding to an incomplete or misunderstood description.
 
 ![How people communicate](../assets/figures/2-3.png)
 

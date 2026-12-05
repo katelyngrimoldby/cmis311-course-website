@@ -1,17 +1,12 @@
 ---
-title: 'Chapter 8: Teams and Team Players in a Service Desk Setting'
-category: 'Chapters 7-9'
-cover: '../assets/cover-images/chapter-8.webp'
-coverAlt: 'A group of diverse office employees celebrating teamwork with a high five.'
-coverAttr: 'Yan Krukau/Pexels'
-previous: 'chapter-7'
-next: 'chapter-9'
+title: "Chapter 8: Teams and Team Players in a Service Desk Setting"
+category: "Chapters 7-9"
+cover: "../assets/cover-images/chapter-8.webp"
+coverAlt: "A group of diverse office employees celebrating teamwork with a high five."
+coverAttr: "Yan Krukau/Pexels"
+previous: "chapter-7"
+next: "chapter-9"
 ---
-## On This Page
-
-- [Chapter Summary](#chapter-summary)
-- [Key Terms](#key-terms)
-- [External Resources](#external-resources)
 
 ## Chapter Summary
 

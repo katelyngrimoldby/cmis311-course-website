@@ -1,17 +1,12 @@
 ---
-title: 'Chapter 7: Business Skills for Technical Professionals'
-category: 'Chapters 7-9'
-cover: '../assets/cover-images/chapter-7.webp'
-coverAlt: 'Three people in a conference room attenting a presentation.'
-coverAttr: 'People Images/Vecteezy'
-previous: 'chapter-6'
-next: 'chapter-8'
+title: "Chapter 7: Business Skills for Technical Professionals"
+category: "Chapters 7-9"
+cover: "../assets/cover-images/chapter-7.webp"
+coverAlt: "Three people in a conference room attenting a presentation."
+coverAttr: "People Images/Vecteezy"
+previous: "chapter-6"
+next: "chapter-8"
 ---
-## On This Page
-
-- [Chapter Summary](#chapter-summary)
-- [Key Terms](#key-terms)
-- [External Resources](#external-resources)
 
 ## Chapter Summary
 
@@ -33,7 +28,6 @@ Service desk analysts also benefit from professional skills such as project mana
 - **Project Charter:** A short document formally authorizing the project and granting authority to the project manager.
 - **Scope Creep:** Unplanned changes to a project’s scope.
 - **Work Breakdown Structure:** A task-oriented breakdown of the work to be done.
-
 
 ## External Resources
 

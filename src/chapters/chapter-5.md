@@ -1,17 +1,12 @@
 ---
-title: 'Chapter 5: Handling Difficult Customer Situations'
-category: 'Chapters 4-6'
-cover: '../assets/cover-images/chapter-5.webp'
-coverAlt: 'Woman sitting with hands on forehead surrounded by upset individuals.'
-coverAttr: 'Fizkes/iStock'
-previous: 'chapter-4'
-next: 'chapter-6'
+title: "Chapter 5: Handling Difficult Customer Situations"
+category: "Chapters 4-6"
+cover: "../assets/cover-images/chapter-5.webp"
+coverAlt: "Woman sitting with hands on forehead surrounded by upset individuals."
+coverAttr: "Fizkes/iStock"
+previous: "chapter-4"
+next: "chapter-6"
 ---
-## On This Page
-
-- [Chapter Summary](#chapter-summary)
-- [Key Terms](#key-terms)
-- [External Resources](#external-resources)
 
 ## Chapter Summary
 
@@ -27,7 +22,6 @@ Additionally, analysts can use strategies to manage challenging interactions and
 - **Follow-Up:** The act of having a service desk or company representative contact the customer after resolution to verify the customer is satisfied, and the incident has not recurred.
 - **Positive Imagery:** Using mental pictures or images to influence thinking positively.
 - **Positive Self-Talk:** Using words to influence thinking positively.
-
 
 ## External Resources
 

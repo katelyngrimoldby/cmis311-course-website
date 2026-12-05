@@ -1,17 +1,12 @@
 ---
-title: 'Chapter 6: Solving and Preventing Incidents and Problems'
-category: 'Chapters 4-6'
-cover: '../assets/cover-images/chapter-6.webp'
-coverAlt: 'Woman with headset monitoring data dashboards and network diagrams on dual monitors.'
-coverAttr: 'Gorodenkoff/Shutterstock'
-previous: 'chapter-5'
-next: 'chapter-7'
+title: "Chapter 6: Solving and Preventing Incidents and Problems"
+category: "Chapters 4-6"
+cover: "../assets/cover-images/chapter-6.webp"
+coverAlt: "Woman with headset monitoring data dashboards and network diagrams on dual monitors."
+coverAttr: "Gorodenkoff/Shutterstock"
+previous: "chapter-5"
+next: "chapter-7"
 ---
-## On This Page
-
-- [Chapter Summary](#chapter-summary)
-- [Key Terms](#key-terms)
-- [External Resources](#external-resources)
 
 ## Chapter Summary
 
@@ -37,7 +32,6 @@ Although incident management resolves an individual incident, it doesn’t preve
 - **Remote Control System:** A technology that lets an analyst view and control a connected device for troubleshooting, file transfers, informal training, or collaboration.
 - **Root Cause Analysis:** A strategy for determining why problems occur and identifying preventative measures.
 - **Trend Analysis:** A strategy for determining and forecasting service trends.
-
 
 ## External Resources
 

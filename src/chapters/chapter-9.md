@@ -1,16 +1,11 @@
 ---
-title: 'Chapter 9: Minimizing Stress and Avoiding Burnout'
-category: 'Chapters 7-9'
-cover: '../assets/cover-images/chapter-8.webp'
-coverAlt: 'A person sitting at a desk in front of a laptop, with one hand resting near the bridge of the nose and eyes'
-coverAttr: 'Luis Alvarez/Getty Images'
-previous: 'chapter-8'
+title: "Chapter 9: Minimizing Stress and Avoiding Burnout"
+category: "Chapters 7-9"
+cover: "../assets/cover-images/chapter-8.webp"
+coverAlt: "A person sitting at a desk in front of a laptop, with one hand resting near the bridge of the nose and eyes"
+coverAttr: "Luis Alvarez/Getty Images"
+previous: "chapter-8"
 ---
-## On This Page
-
-- [Chapter Summary](#chapter-summary)
-- [Key Terms](#key-terms)
-- [External Resources](#external-resources)
 
 ## Chapter Summary
 
@@ -18,7 +13,7 @@ Customer support can be a stressful occupation because service desk professional
 
 ![Ergonomically aligned chair, monitor, and keyboard](../assets/figures/9-5.png)
 
-Managing stress also requires developing habits that help maintain control over work and personal responsibilities, such as staying organized, managing time effectively, taking breaks, exercising, and maintaining an ergonomic workspace to reduce physical strain. Additionally, long-term stress can cause burnout, a form of physical and emotional exhaustion that requires deliberate recovery. It can develop when stress goes unmanaged over time, especially when people feel overwhelmed or unable to control their workload. Organizational habits, such as keeping incident records current, regularly checking open requests, and planning daily tasks, can reduce the pressure of an overwhelming or unpredictable work environment. 
+Managing stress also requires developing habits that help maintain control over work and personal responsibilities, such as staying organized, managing time effectively, taking breaks, exercising, and maintaining an ergonomic workspace to reduce physical strain. Additionally, long-term stress can cause burnout, a form of physical and emotional exhaustion that requires deliberate recovery. It can develop when stress goes unmanaged over time, especially when people feel overwhelmed or unable to control their workload. Organizational habits, such as keeping incident records current, regularly checking open requests, and planning daily tasks, can reduce the pressure of an overwhelming or unpredictable work environment.
 
 ## Key Terms
 
@@ -27,7 +22,6 @@ Managing stress also requires developing habits that help maintain control over 
 - **Distress:** A negative form of stress that can cause strain, anxiety, or suffering.
 - **Eustress:** A positive form of stress that motivates and creates a sense of accomplishment.
 - **Repetitive Stress Injuries:** Damage to muscles, tendons, nerves, or joints caused by repeating the same motion, holding an awkward posture, or overusing a body part over time.
-
 
 ## External Resources
 

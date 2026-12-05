@@ -1,16 +1,11 @@
 ---
-title: 'Chapter 1: Achieving High Customer Satisfaction'
-category: 'Chapters 1-3'
-cover: '../assets/cover-images/chapter-1.webp'
-coverAlt: 'Customer satisfaction percentage guage on a smartphone.'
-coverAttr: 'Dilok Klaisataporn/Shutterstock'
-next: 'chapter-2'
+title: "Chapter 1: Achieving High Customer Satisfaction"
+category: "Chapters 1-3"
+cover: "../assets/cover-images/chapter-1.webp"
+coverAlt: "Customer satisfaction percentage guage on a smartphone."
+coverAttr: "Dilok Klaisataporn/Shutterstock"
+next: "chapter-2"
 ---
-## On This Page
-
-- [Chapter Summary](#chapter-summary)
-- [Key Terms](#key-terms)
-- [External Resources](#external-resources)
 
 ## Chapter Summary
 
@@ -36,7 +31,6 @@ Customer satisfaction depends on understanding customer expectations and deliver
 - **Operational Level Agreement:** An agreement between internal support groups that reinforces a Service Level Agreement by ensuring all parties understand their respective responsibilities.
 - **Service Level Agreement:** A written document that outlines the services the service desk can provide the customer and how service performance is measured, as well as the customer’s responsibilities.
 - **Web 2.0:** A term referring to the emergence of websites that emphasize user-generated content and interactivity.
-
 
 ## External Resources
 
